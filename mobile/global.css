@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom utilities for FindaStay */
+@layer utilities {
+  .gradient-primary {
+    background: linear-gradient(135deg, #E86A33 0%, #F5A647 100%);
+  }
+
+  .text-gradient {
+    color: #E86A33;
+  }
+}
